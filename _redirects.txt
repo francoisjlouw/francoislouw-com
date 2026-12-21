@@ -9,3 +9,4 @@
 
 /assets/css/*   200   Cache-Control:max-age=31536000
 /assets/js/*    200   Cache-Control:max-age=31536000
+/prints    /prints.html    200
